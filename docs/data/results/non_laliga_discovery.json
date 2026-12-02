@@ -312,12 +312,45 @@
         ]
       },
       "verification_state": "NOT_MANUALLY_APPROVED"
+    },
+    {
+      "fixture": {
+        "away": "多特蒙德",
+        "home": "法兰克福",
+        "kickoff_utc": "2026-12-02T19:45:00+00:00",
+        "league": "德国杯",
+        "t_match_id": "t:2026-12-03:周三007"
+      },
+      "formal_independent_model_evaluated": false,
+      "has_prematch_baseline_record": true,
+      "provider_state": {
+        "espn": "CANDIDATE_FOUND",
+        "football_data": "NO_CONFIRMED_MATCH"
+      },
+      "sources": {
+        "espn": [
+          {
+            "away": "Borussia Dortmund",
+            "away_id": "124",
+            "finished": false,
+            "full_time": null,
+            "home": "Eintracht Frankfurt",
+            "home_id": "125",
+            "kickoff_utc": "2026-12-02T19:45Z",
+            "match_id": "401932916",
+            "provider": "espn",
+            "status": "STATUS_SCHEDULED"
+          }
+        ],
+        "football_data": []
+      },
+      "verification_state": "NOT_MANUALLY_APPROVED"
     }
   ],
-  "checked_at_utc": "2026-12-01T03:54:13.186079+00:00",
+  "checked_at_utc": "2026-12-02T04:32:49.983810+00:00",
   "fixture_identity_conflicts": [],
-  "fixtures_examined": 6,
+  "fixtures_examined": 7,
   "note_cn": "发现的比赛只作为候选；未经人工批准的双源比赛身份绝不自动升级；杯赛加时与点球必须另行确认90分钟比分。",
-  "provider_requests": 7,
+  "provider_requests": 10,
   "schema_version": "TPlusNonLaLigaV5.2"
 }
