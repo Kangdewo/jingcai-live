@@ -3,58 +3,6 @@
   "cases": [
     {
       "fixture": {
-        "away": "博洛尼亚",
-        "home": "威尼斯",
-        "kickoff_utc": "2026-11-27T19:45:00+00:00",
-        "league": "意甲",
-        "t_match_id": "t:2026-11-28:周五006"
-      },
-      "formal_independent_model_evaluated": false,
-      "has_prematch_baseline_record": true,
-      "provider_state": {
-        "espn": "CANDIDATE_FOUND",
-        "football_data": "CANDIDATE_FOUND"
-      },
-      "sources": {
-        "espn": [
-          {
-            "away": "Bologna",
-            "away_id": "107",
-            "finished": true,
-            "full_time": [
-              0,
-              0
-            ],
-            "home": "Venezia",
-            "home_id": "17530",
-            "kickoff_utc": "2026-11-27T19:45Z",
-            "match_id": "401875004",
-            "provider": "espn",
-            "status": "STATUS_FULL_TIME"
-          }
-        ],
-        "football_data": [
-          {
-            "away": "Bologna FC 1909",
-            "away_id": 103,
-            "finished": true,
-            "full_time": [
-              0,
-              0
-            ],
-            "home": "Venezia FC",
-            "home_id": 454,
-            "kickoff_utc": "2026-11-27T19:45:00Z",
-            "match_id": 558515,
-            "provider": "football_data",
-            "status": "FINISHED"
-          }
-        ]
-      },
-      "verification_state": "NOT_MANUALLY_APPROVED"
-    },
-    {
-      "fixture": {
         "away": "拉齐奥",
         "home": "都灵",
         "kickoff_utc": "2026-11-28T17:00:00+00:00",
@@ -375,7 +323,7 @@
             "kickoff_utc": "2026-12-04T19:45Z",
             "match_id": "401874984",
             "provider": "espn",
-            "status": "STATUS_SCHEDULED"
+            "status": "STATUS_SECOND_HALF"
           }
         ],
         "football_data": [
@@ -389,6 +337,98 @@
             "kickoff_utc": "2026-12-04T19:45:00Z",
             "match_id": 558502,
             "provider": "football_data",
+            "status": "IN_PLAY"
+          }
+        ]
+      },
+      "verification_state": "NOT_MANUALLY_APPROVED"
+    },
+    {
+      "fixture": {
+        "away": "科莫",
+        "home": "蒙扎",
+        "kickoff_utc": "2026-12-05T14:00:00+00:00",
+        "league": "意甲",
+        "t_match_id": "t:2026-12-05:周六007"
+      },
+      "formal_independent_model_evaluated": false,
+      "has_prematch_baseline_record": true,
+      "provider_state": {
+        "espn": "CANDIDATE_FOUND",
+        "football_data": "CANDIDATE_FOUND"
+      },
+      "sources": {
+        "espn": [
+          {
+            "away": "Como",
+            "away_id": "2572",
+            "finished": false,
+            "full_time": null,
+            "home": "Monza",
+            "home_id": "4007",
+            "kickoff_utc": "2026-12-05T14:00Z",
+            "match_id": "401874975",
+            "provider": "espn",
+            "status": "STATUS_SCHEDULED"
+          }
+        ],
+        "football_data": [
+          {
+            "away": "Como 1907",
+            "away_id": 7397,
+            "finished": false,
+            "full_time": null,
+            "home": "AC Monza",
+            "home_id": 5911,
+            "kickoff_utc": "2026-12-05T14:00:00Z",
+            "match_id": 558507,
+            "provider": "football_data",
+            "status": "TIMED"
+          }
+        ]
+      },
+      "verification_state": "NOT_MANUALLY_APPROVED"
+    },
+    {
+      "fixture": {
+        "away": "都灵",
+        "home": "热那亚",
+        "kickoff_utc": "2026-12-06T11:30:00+00:00",
+        "league": "意甲",
+        "t_match_id": "t:2026-12-06:周日006"
+      },
+      "formal_independent_model_evaluated": false,
+      "has_prematch_baseline_record": true,
+      "provider_state": {
+        "espn": "CANDIDATE_FOUND",
+        "football_data": "CANDIDATE_FOUND"
+      },
+      "sources": {
+        "espn": [
+          {
+            "away": "Torino",
+            "away_id": "239",
+            "finished": false,
+            "full_time": null,
+            "home": "Genoa",
+            "home_id": "3263",
+            "kickoff_utc": "2026-12-06T11:30Z",
+            "match_id": "401875017",
+            "provider": "espn",
+            "status": "STATUS_SCHEDULED"
+          }
+        ],
+        "football_data": [
+          {
+            "away": "Torino FC",
+            "away_id": 586,
+            "finished": false,
+            "full_time": null,
+            "home": "Genoa CFC",
+            "home_id": 107,
+            "kickoff_utc": "2026-12-06T11:30:00Z",
+            "match_id": 558499,
+            "provider": "football_data",
             "status": "TIMED"
           }
         ]
@@ -396,10 +436,10 @@
       "verification_state": "NOT_MANUALLY_APPROVED"
     }
   ],
-  "checked_at_utc": "2026-12-04T08:18:17.325583+00:00",
+  "checked_at_utc": "2026-12-04T21:30:01.344682+00:00",
   "fixture_identity_conflicts": [],
-  "fixtures_examined": 8,
+  "fixtures_examined": 9,
   "note_cn": "发现的比赛只作为候选；未经人工批准的双源比赛身份绝不自动升级；杯赛加时与点球必须另行确认90分钟比分。",
-  "provider_requests": 14,
+  "provider_requests": 15,
   "schema_version": "TPlusNonLaLigaV5.2"
 }
