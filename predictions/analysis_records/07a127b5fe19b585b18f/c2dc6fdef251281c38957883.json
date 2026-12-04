@@ -1,0 +1,262 @@
+{
+  "analysis_created_at_utc": "2026-12-04T08:59:24.515605+00:00",
+  "analysis_input_hash": "c2dc6fdef251281c38957883",
+  "away": "里昂",
+  "betting_instruction": false,
+  "five_markets_covered": 5,
+  "history_league_prior": {
+    "asof_rule": "season_year < fixture_calendar_year; current year strictly excluded",
+    "ft_1x2": {
+      "away": 0.27083333,
+      "draw": 0.21527778,
+      "home": 0.51388889
+    },
+    "league_keys": [
+      "FRA1"
+    ],
+    "quality": "league_prior_only; NOT team form, xG, or independently timestamped historical odds",
+    "sample_size": 144,
+    "selected_complete_prior_years": [
+      2025
+    ],
+    "source": "history_feed/league_seasons.json",
+    "source_kind": "previous_seasons_aggregated_real_results",
+    "top_exact_scores": [
+      {
+        "count": 25,
+        "historical_frequency": 0.17361111,
+        "score": "1:0"
+      },
+      {
+        "count": 13,
+        "historical_frequency": 0.09027778,
+        "score": "0:1"
+      },
+      {
+        "count": 11,
+        "historical_frequency": 0.07638889,
+        "score": "1:2"
+      },
+      {
+        "count": 11,
+        "historical_frequency": 0.07638889,
+        "score": "1:1"
+      },
+      {
+        "count": 10,
+        "historical_frequency": 0.06944444,
+        "score": "2:0"
+      },
+      {
+        "count": 9,
+        "historical_frequency": 0.0625,
+        "score": "3:1"
+      },
+      {
+        "count": 8,
+        "historical_frequency": 0.05555556,
+        "score": "2:2"
+      },
+      {
+        "count": 8,
+        "historical_frequency": 0.05555556,
+        "score": "0:0"
+      }
+    ],
+    "total_goals": {
+      "0": 0.05555556,
+      "1": 0.26388889,
+      "2": 0.16666667,
+      "3": 0.18055556,
+      "4": 0.13888889,
+      "5": 0.09722222,
+      "6": 0.04166667,
+      "7": 0.05555556
+    }
+  },
+  "home": "特鲁瓦",
+  "independent_team_form_available": false,
+  "kickoff_utc": "2026-12-06T14:00:00+00:00",
+  "lead_minutes_at_recording": 3180.59,
+  "league": "法甲",
+  "legacy_market_input_hash": "e856f4b6b621ec8bff3e",
+  "market_handicap_integer": "+1",
+  "market_minus_history_prior_spf": {
+    "away": 0.251513,
+    "draw": 0.039082,
+    "home": -0.290596
+  },
+  "market_odds_implied": {
+    "exact_score": {
+      "method": "inverse_decimal_odds_normalized; not independent forecasting",
+      "overround": 0.459558,
+      "probabilities": {
+        "0:0": 0.05709489,
+        "0:1": 0.09787696,
+        "0:2": 0.08564234,
+        "0:3": 0.04893848,
+        "0:4": 0.01957539,
+        "0:5": 0.00685139,
+        "1:0": 0.06228534,
+        "1:1": 0.11418979,
+        "1:2": 0.10540596,
+        "1:3": 0.05709489,
+        "1:4": 0.02283796,
+        "1:5": 0.00856423,
+        "2:0": 0.03114267,
+        "2:1": 0.06228534,
+        "2:2": 0.05709489,
+        "2:3": 0.03262565,
+        "2:4": 0.01522531,
+        "2:5": 0.00570949,
+        "3:0": 0.01141898,
+        "3:1": 0.02141059,
+        "3:2": 0.02015114,
+        "3:3": 0.01370277,
+        "4:0": 0.00342569,
+        "4:1": 0.00685139,
+        "4:2": 0.00685139,
+        "5:0": 0.0011419,
+        "5:1": 0.00171285,
+        "5:2": 0.00152253,
+        "平其它": 0.00195754,
+        "胜其它": 0.00570949,
+        "负其它": 0.01370277
+      },
+      "top_three": [
+        {
+          "outcome": "1:1",
+          "probability": 0.11418979
+        },
+        {
+          "outcome": "1:2",
+          "probability": 0.10540596
+        },
+        {
+          "outcome": "0:1",
+          "probability": 0.09787696
+        }
+      ]
+    },
+    "half_full": {
+      "method": "inverse_decimal_odds_normalized; not independent forecasting",
+      "overround": 0.254526,
+      "probabilities": {
+        "aa": 0.29522736,
+        "ad": 0.05314092,
+        "ah": 0.02277468,
+        "da": 0.18116224,
+        "dd": 0.14492979,
+        "dh": 0.0937781,
+        "ha": 0.03321308,
+        "hd": 0.05314092,
+        "hh": 0.1226329
+      },
+      "top_three": [
+        {
+          "outcome": "aa",
+          "probability": 0.29522736
+        },
+        {
+          "outcome": "da",
+          "probability": 0.18116224
+        },
+        {
+          "outcome": "dd",
+          "probability": 0.14492979
+        }
+      ]
+    },
+    "rqspf": {
+      "method": "inverse_decimal_odds_normalized; not independent forecasting",
+      "overround": 0.13908,
+      "probabilities": {
+        "away": 0.27606968,
+        "draw": 0.25446423,
+        "home": 0.46946609
+      },
+      "top_three": [
+        {
+          "outcome": "home",
+          "probability": 0.46946609
+        },
+        {
+          "outcome": "away",
+          "probability": 0.27606968
+        },
+        {
+          "outcome": "draw",
+          "probability": 0.25446423
+        }
+      ]
+    },
+    "spf": {
+      "method": "inverse_decimal_odds_normalized; not independent forecasting",
+      "overround": 0.139546,
+      "probabilities": {
+        "away": 0.52234666,
+        "draw": 0.25436011,
+        "home": 0.22329323
+      },
+      "top_three": [
+        {
+          "outcome": "away",
+          "probability": 0.52234666
+        },
+        {
+          "outcome": "draw",
+          "probability": 0.25436011
+        },
+        {
+          "outcome": "home",
+          "probability": 0.22329323
+        }
+      ]
+    },
+    "total_goals": {
+      "method": "inverse_decimal_odds_normalized; not independent forecasting",
+      "overround": 0.253759,
+      "probabilities": {
+        "0": 0.06646681,
+        "1": 0.15952034,
+        "2": 0.2278862,
+        "3": 0.2311889,
+        "4": 0.15338494,
+        "5": 0.08395807,
+        "6": 0.04691775,
+        "7": 0.03067699
+      },
+      "top_three": [
+        {
+          "outcome": "3",
+          "probability": 0.2311889
+        },
+        {
+          "outcome": "2",
+          "probability": 0.2278862
+        },
+        {
+          "outcome": "1",
+          "probability": 0.15952034
+        }
+      ]
+    }
+  },
+  "model_class": "market_and_prior_research_not_independent_model",
+  "model_id": "market_5way_with_historical_league_context_v041",
+  "official_005_prediction": null,
+  "prior_available_for_match": true,
+  "schema_version": "TPlusFiveMarketHistory.0.4.1",
+  "source_input_cutoff_utc": "2026-12-04T08:59:24+00:00",
+  "source_match_key": "7013",
+  "t_match_id": "t:2026-12-06:周日013",
+  "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
+  "true_xg_available": false,
+  "warnings": [
+    "All five market probabilities are derived from current T odds; they are NOT independent forecasts.",
+    "Historical priors are completed EARLIER calendar years only and cannot predict a specific matchup.",
+    "No independently verified 005, lineup, injuries, or xG data in these inputs.",
+    "Historical result frequencies are not historical bookmaker quoted prices.",
+    "Historical Chinese Jingcai half/full and integer handicap prices are not reconstructed."
+  ]
+}
