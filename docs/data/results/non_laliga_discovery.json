@@ -3,58 +3,6 @@
   "cases": [
     {
       "fixture": {
-        "away": "AC米兰",
-        "home": "卡利亚里",
-        "kickoff_utc": "2026-11-30T19:45:00+00:00",
-        "league": "意甲",
-        "t_match_id": "t:2026-12-01:周一003"
-      },
-      "formal_independent_model_evaluated": false,
-      "has_prematch_baseline_record": true,
-      "provider_state": {
-        "espn": "CANDIDATE_FOUND",
-        "football_data": "CANDIDATE_FOUND"
-      },
-      "sources": {
-        "espn": [
-          {
-            "away": "AC Milan",
-            "away_id": "103",
-            "finished": true,
-            "full_time": [
-              0,
-              1
-            ],
-            "home": "Cagliari",
-            "home_id": "2925",
-            "kickoff_utc": "2026-11-30T19:45Z",
-            "match_id": "401875019",
-            "provider": "espn",
-            "status": "STATUS_FULL_TIME"
-          }
-        ],
-        "football_data": [
-          {
-            "away": "AC Milan",
-            "away_id": 98,
-            "finished": true,
-            "full_time": [
-              0,
-              1
-            ],
-            "home": "Cagliari Calcio",
-            "home_id": 104,
-            "kickoff_utc": "2026-11-30T19:45:00Z",
-            "match_id": 558510,
-            "provider": "football_data",
-            "status": "FINISHED"
-          }
-        ]
-      },
-      "verification_state": "NOT_MANUALLY_APPROVED"
-    },
-    {
-      "fixture": {
         "away": "多特蒙德",
         "home": "法兰克福",
         "kickoff_utc": "2026-12-02T19:45:00+00:00",
@@ -316,38 +264,44 @@
           {
             "away": "Sassuolo",
             "away_id": "3997",
-            "finished": false,
-            "full_time": null,
+            "finished": true,
+            "full_time": [
+              2,
+              1
+            ],
             "home": "Venezia",
             "home_id": "17530",
             "kickoff_utc": "2026-12-07T17:30Z",
             "match_id": "401875011",
             "provider": "espn",
-            "status": "STATUS_SCHEDULED"
+            "status": "STATUS_FULL_TIME"
           }
         ],
         "football_data": [
           {
             "away": "US Sassuolo Calcio",
             "away_id": 471,
-            "finished": false,
-            "full_time": null,
+            "finished": true,
+            "full_time": [
+              2,
+              1
+            ],
             "home": "Venezia FC",
             "home_id": 454,
             "kickoff_utc": "2026-12-07T17:30:00Z",
             "match_id": 558506,
             "provider": "football_data",
-            "status": "TIMED"
+            "status": "FINISHED"
           }
         ]
       },
       "verification_state": "NOT_MANUALLY_APPROVED"
     }
   ],
-  "checked_at_utc": "2026-12-07T09:52:40.090520+00:00",
+  "checked_at_utc": "2026-12-08T03:00:02.848225+00:00",
   "fixture_identity_conflicts": [],
-  "fixtures_examined": 7,
+  "fixtures_examined": 6,
   "note_cn": "发现的比赛只作为候选；未经人工批准的双源比赛身份绝不自动升级；杯赛加时与点球必须另行确认90分钟比分。",
-  "provider_requests": 14,
+  "provider_requests": 10,
   "schema_version": "TPlusNonLaLigaV5.2"
 }
