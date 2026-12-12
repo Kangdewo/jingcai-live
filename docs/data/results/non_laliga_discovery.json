@@ -3,26 +3,6 @@
   "cases": [
     {
       "fixture": {
-        "away": "罗马",
-        "home": "博洛尼亚",
-        "kickoff_utc": "2026-12-04T19:45:00+00:00",
-        "league": "意甲",
-        "t_match_id": "t:2026-12-05:周五007"
-      },
-      "formal_independent_model_evaluated": false,
-      "has_prematch_baseline_record": true,
-      "provider_state": {
-        "espn": "NO_CONFIRMED_MATCH",
-        "football_data": "NO_CONFIRMED_MATCH"
-      },
-      "sources": {
-        "espn": [],
-        "football_data": []
-      },
-      "verification_state": "NOT_MANUALLY_APPROVED"
-    },
-    {
-      "fixture": {
         "away": "科莫",
         "home": "蒙扎",
         "kickoff_utc": "2026-12-05T14:00:00+00:00",
@@ -32,12 +12,44 @@
       "formal_independent_model_evaluated": false,
       "has_prematch_baseline_record": true,
       "provider_state": {
-        "espn": "NO_CONFIRMED_MATCH",
-        "football_data": "NO_CONFIRMED_MATCH"
+        "espn": "CANDIDATE_FOUND",
+        "football_data": "CANDIDATE_FOUND"
       },
       "sources": {
-        "espn": [],
-        "football_data": []
+        "espn": [
+          {
+            "away": "Como",
+            "away_id": "2572",
+            "finished": true,
+            "full_time": [
+              2,
+              0
+            ],
+            "home": "Monza",
+            "home_id": "4007",
+            "kickoff_utc": "2026-12-05T14:00Z",
+            "match_id": "401874975",
+            "provider": "espn",
+            "status": "STATUS_FULL_TIME"
+          }
+        ],
+        "football_data": [
+          {
+            "away": "Como 1907",
+            "away_id": 7397,
+            "finished": true,
+            "full_time": [
+              2,
+              0
+            ],
+            "home": "AC Monza",
+            "home_id": 5911,
+            "kickoff_utc": "2026-12-05T14:00:00Z",
+            "match_id": 558507,
+            "provider": "football_data",
+            "status": "FINISHED"
+          }
+        ]
       },
       "verification_state": "NOT_MANUALLY_APPROVED"
     },
@@ -52,12 +64,44 @@
       "formal_independent_model_evaluated": false,
       "has_prematch_baseline_record": true,
       "provider_state": {
-        "espn": "NO_CONFIRMED_MATCH",
-        "football_data": "NO_CONFIRMED_MATCH"
+        "espn": "CANDIDATE_FOUND",
+        "football_data": "CANDIDATE_FOUND"
       },
       "sources": {
-        "espn": [],
-        "football_data": []
+        "espn": [
+          {
+            "away": "Torino",
+            "away_id": "239",
+            "finished": true,
+            "full_time": [
+              2,
+              2
+            ],
+            "home": "Genoa",
+            "home_id": "3263",
+            "kickoff_utc": "2026-12-06T11:30Z",
+            "match_id": "401875017",
+            "provider": "espn",
+            "status": "STATUS_FULL_TIME"
+          }
+        ],
+        "football_data": [
+          {
+            "away": "Torino FC",
+            "away_id": 586,
+            "finished": true,
+            "full_time": [
+              2,
+              2
+            ],
+            "home": "Genoa CFC",
+            "home_id": 107,
+            "kickoff_utc": "2026-12-06T11:30:00Z",
+            "match_id": 558499,
+            "provider": "football_data",
+            "status": "FINISHED"
+          }
+        ]
       },
       "verification_state": "NOT_MANUALLY_APPROVED"
     },
@@ -72,12 +116,44 @@
       "formal_independent_model_evaluated": false,
       "has_prematch_baseline_record": true,
       "provider_state": {
-        "espn": "NO_CONFIRMED_MATCH",
-        "football_data": "NO_CONFIRMED_MATCH"
+        "espn": "CANDIDATE_FOUND",
+        "football_data": "CANDIDATE_FOUND"
       },
       "sources": {
-        "espn": [],
-        "football_data": []
+        "espn": [
+          {
+            "away": "Udinese",
+            "away_id": "118",
+            "finished": true,
+            "full_time": [
+              4,
+              0
+            ],
+            "home": "Juventus",
+            "home_id": "111",
+            "kickoff_utc": "2026-12-06T17:00Z",
+            "match_id": "401875006",
+            "provider": "espn",
+            "status": "STATUS_FULL_TIME"
+          }
+        ],
+        "football_data": [
+          {
+            "away": "Udinese Calcio",
+            "away_id": 115,
+            "finished": true,
+            "full_time": [
+              4,
+              0
+            ],
+            "home": "Juventus FC",
+            "home_id": 109,
+            "kickoff_utc": "2026-12-06T17:00:00Z",
+            "match_id": 558500,
+            "provider": "football_data",
+            "status": "FINISHED"
+          }
+        ]
       },
       "verification_state": "NOT_MANUALLY_APPROVED"
     },
@@ -92,12 +168,44 @@
       "formal_independent_model_evaluated": false,
       "has_prematch_baseline_record": true,
       "provider_state": {
-        "espn": "NO_CONFIRMED_MATCH",
-        "football_data": "NO_CONFIRMED_MATCH"
+        "espn": "CANDIDATE_FOUND",
+        "football_data": "CANDIDATE_FOUND"
       },
       "sources": {
-        "espn": [],
-        "football_data": []
+        "espn": [
+          {
+            "away": "Sassuolo",
+            "away_id": "3997",
+            "finished": true,
+            "full_time": [
+              2,
+              1
+            ],
+            "home": "Venezia",
+            "home_id": "17530",
+            "kickoff_utc": "2026-12-07T17:30Z",
+            "match_id": "401875011",
+            "provider": "espn",
+            "status": "STATUS_FULL_TIME"
+          }
+        ],
+        "football_data": [
+          {
+            "away": "US Sassuolo Calcio",
+            "away_id": 471,
+            "finished": true,
+            "full_time": [
+              2,
+              1
+            ],
+            "home": "Venezia FC",
+            "home_id": 454,
+            "kickoff_utc": "2026-12-07T17:30:00Z",
+            "match_id": 558506,
+            "provider": "football_data",
+            "status": "FINISHED"
+          }
+        ]
       },
       "verification_state": "NOT_MANUALLY_APPROVED"
     },
@@ -112,12 +220,38 @@
       "formal_independent_model_evaluated": false,
       "has_prematch_baseline_record": true,
       "provider_state": {
-        "espn": "NO_CONFIRMED_MATCH",
-        "football_data": "NO_CONFIRMED_MATCH"
+        "espn": "CANDIDATE_FOUND",
+        "football_data": "CANDIDATE_FOUND"
       },
       "sources": {
-        "espn": [],
-        "football_data": []
+        "espn": [
+          {
+            "away": "Venezia",
+            "away_id": "17530",
+            "finished": false,
+            "full_time": null,
+            "home": "Cagliari",
+            "home_id": "2925",
+            "kickoff_utc": "2026-12-12T14:00Z",
+            "match_id": "401874820",
+            "provider": "espn",
+            "status": "STATUS_SCHEDULED"
+          }
+        ],
+        "football_data": [
+          {
+            "away": "Venezia FC",
+            "away_id": 454,
+            "finished": false,
+            "full_time": null,
+            "home": "Cagliari Calcio",
+            "home_id": 104,
+            "kickoff_utc": "2026-12-12T14:00:00Z",
+            "match_id": 558494,
+            "provider": "football_data",
+            "status": "TIMED"
+          }
+        ]
       },
       "verification_state": "NOT_MANUALLY_APPROVED"
     },
@@ -132,12 +266,38 @@
       "formal_independent_model_evaluated": false,
       "has_prematch_baseline_record": true,
       "provider_state": {
-        "espn": "NO_CONFIRMED_MATCH",
-        "football_data": "NO_CONFIRMED_MATCH"
+        "espn": "CANDIDATE_FOUND",
+        "football_data": "CANDIDATE_FOUND"
       },
       "sources": {
-        "espn": [],
-        "football_data": []
+        "espn": [
+          {
+            "away": "Bologna",
+            "away_id": "107",
+            "finished": false,
+            "full_time": null,
+            "home": "Como",
+            "home_id": "2572",
+            "kickoff_utc": "2026-12-12T19:45Z",
+            "match_id": "401874821",
+            "provider": "espn",
+            "status": "STATUS_SCHEDULED"
+          }
+        ],
+        "football_data": [
+          {
+            "away": "Bologna FC 1909",
+            "away_id": 103,
+            "finished": false,
+            "full_time": null,
+            "home": "Como 1907",
+            "home_id": 7397,
+            "kickoff_utc": "2026-12-12T19:45:00Z",
+            "match_id": 558490,
+            "provider": "football_data",
+            "status": "TIMED"
+          }
+        ]
       },
       "verification_state": "NOT_MANUALLY_APPROVED"
     },
@@ -152,20 +312,46 @@
       "formal_independent_model_evaluated": false,
       "has_prematch_baseline_record": true,
       "provider_state": {
-        "espn": "NO_CONFIRMED_MATCH",
-        "football_data": "NO_CONFIRMED_MATCH"
+        "espn": "CANDIDATE_FOUND",
+        "football_data": "CANDIDATE_FOUND"
       },
       "sources": {
-        "espn": [],
-        "football_data": []
+        "espn": [
+          {
+            "away": "AS Roma",
+            "away_id": "104",
+            "finished": false,
+            "full_time": null,
+            "home": "Lazio",
+            "home_id": "112",
+            "kickoff_utc": "2026-12-13T11:30Z",
+            "match_id": "401875007",
+            "provider": "espn",
+            "status": "STATUS_SCHEDULED"
+          }
+        ],
+        "football_data": [
+          {
+            "away": "AS Roma",
+            "away_id": 100,
+            "finished": false,
+            "full_time": null,
+            "home": "SS Lazio",
+            "home_id": 110,
+            "kickoff_utc": "2026-12-13T11:30:00Z",
+            "match_id": 558498,
+            "provider": "football_data",
+            "status": "TIMED"
+          }
+        ]
       },
       "verification_state": "NOT_MANUALLY_APPROVED"
     }
   ],
-  "checked_at_utc": "2026-12-11T16:27:22.679970+00:00",
+  "checked_at_utc": "2026-12-12T10:08:32.687627+00:00",
   "fixture_identity_conflicts": [],
-  "fixtures_examined": 8,
+  "fixtures_examined": 7,
   "note_cn": "发现的比赛只作为候选；未经人工批准的双源比赛身份绝不自动升级；杯赛加时与点球必须另行确认90分钟比分。",
-  "provider_requests": 0,
+  "provider_requests": 12,
   "schema_version": "TPlusNonLaLigaV5.2"
 }
