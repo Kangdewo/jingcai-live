@@ -3,110 +3,6 @@
   "cases": [
     {
       "fixture": {
-        "away": "都灵",
-        "home": "热那亚",
-        "kickoff_utc": "2026-12-06T11:30:00+00:00",
-        "league": "意甲",
-        "t_match_id": "t:2026-12-06:周日006"
-      },
-      "formal_independent_model_evaluated": false,
-      "has_prematch_baseline_record": true,
-      "provider_state": {
-        "espn": "CANDIDATE_FOUND",
-        "football_data": "CANDIDATE_FOUND"
-      },
-      "sources": {
-        "espn": [
-          {
-            "away": "Torino",
-            "away_id": "239",
-            "finished": true,
-            "full_time": [
-              2,
-              2
-            ],
-            "home": "Genoa",
-            "home_id": "3263",
-            "kickoff_utc": "2026-12-06T11:30Z",
-            "match_id": "401875017",
-            "provider": "espn",
-            "status": "STATUS_FULL_TIME"
-          }
-        ],
-        "football_data": [
-          {
-            "away": "Torino FC",
-            "away_id": 586,
-            "finished": true,
-            "full_time": [
-              2,
-              2
-            ],
-            "home": "Genoa CFC",
-            "home_id": 107,
-            "kickoff_utc": "2026-12-06T11:30:00Z",
-            "match_id": 558499,
-            "provider": "football_data",
-            "status": "FINISHED"
-          }
-        ]
-      },
-      "verification_state": "NOT_MANUALLY_APPROVED"
-    },
-    {
-      "fixture": {
-        "away": "乌迪内斯",
-        "home": "尤文图斯",
-        "kickoff_utc": "2026-12-06T17:00:00+00:00",
-        "league": "意甲",
-        "t_match_id": "t:2026-12-07:周日018"
-      },
-      "formal_independent_model_evaluated": false,
-      "has_prematch_baseline_record": true,
-      "provider_state": {
-        "espn": "CANDIDATE_FOUND",
-        "football_data": "CANDIDATE_FOUND"
-      },
-      "sources": {
-        "espn": [
-          {
-            "away": "Udinese",
-            "away_id": "118",
-            "finished": true,
-            "full_time": [
-              4,
-              0
-            ],
-            "home": "Juventus",
-            "home_id": "111",
-            "kickoff_utc": "2026-12-06T17:00Z",
-            "match_id": "401875006",
-            "provider": "espn",
-            "status": "STATUS_FULL_TIME"
-          }
-        ],
-        "football_data": [
-          {
-            "away": "Udinese Calcio",
-            "away_id": 115,
-            "finished": true,
-            "full_time": [
-              4,
-              0
-            ],
-            "home": "Juventus FC",
-            "home_id": 109,
-            "kickoff_utc": "2026-12-06T17:00:00Z",
-            "match_id": 558500,
-            "provider": "football_data",
-            "status": "FINISHED"
-          }
-        ]
-      },
-      "verification_state": "NOT_MANUALLY_APPROVED"
-    },
-    {
-      "fixture": {
         "away": "萨索洛",
         "home": "威尼斯",
         "kickoff_utc": "2026-12-07T17:30:00+00:00",
@@ -280,38 +176,44 @@
           {
             "away": "AS Roma",
             "away_id": "104",
-            "finished": false,
-            "full_time": null,
+            "finished": true,
+            "full_time": [
+              2,
+              1
+            ],
             "home": "Lazio",
             "home_id": "112",
             "kickoff_utc": "2026-12-13T11:30Z",
             "match_id": "401875007",
             "provider": "espn",
-            "status": "STATUS_SCHEDULED"
+            "status": "STATUS_FULL_TIME"
           }
         ],
         "football_data": [
           {
             "away": "AS Roma",
             "away_id": 100,
-            "finished": false,
-            "full_time": null,
+            "finished": true,
+            "full_time": [
+              2,
+              1
+            ],
             "home": "SS Lazio",
             "home_id": 110,
             "kickoff_utc": "2026-12-13T11:30:00Z",
             "match_id": 558498,
             "provider": "football_data",
-            "status": "TIMED"
+            "status": "FINISHED"
           }
         ]
       },
       "verification_state": "NOT_MANUALLY_APPROVED"
     }
   ],
-  "checked_at_utc": "2026-12-13T05:14:41.250202+00:00",
+  "checked_at_utc": "2026-12-13T22:53:43.902237+00:00",
   "fixture_identity_conflicts": [],
-  "fixtures_examined": 6,
+  "fixtures_examined": 4,
   "note_cn": "发现的比赛只作为候选；未经人工批准的双源比赛身份绝不自动升级；杯赛加时与点球必须另行确认90分钟比分。",
-  "provider_requests": 11,
+  "provider_requests": 10,
   "schema_version": "TPlusNonLaLigaV5.2"
 }
