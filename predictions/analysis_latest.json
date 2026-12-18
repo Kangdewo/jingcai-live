@@ -1,732 +1,19 @@
 {
   "explicitly_not_005": true,
-  "generated_at_utc": "2026-12-18T14:04:46.176247+00:00",
-  "historic_league_context_count": 31,
+  "generated_at_utc": "2026-12-18T18:47:56.315056+00:00",
+  "historic_league_context_count": 29,
   "markets_coverage": {
-    "exact_score": 37,
-    "half_full": 37,
-    "rqspf": 37,
-    "spf": 37,
-    "total_goals": 37
+    "exact_score": 34,
+    "half_full": 34,
+    "rqspf": 34,
+    "spf": 34,
+    "total_goals": 34
   },
-  "match_count": 37,
+  "match_count": 34,
   "matches": [
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "604519a7875952a5b0a06ef1",
-      "away": "图卢兹",
-      "betting_instruction": false,
-      "five_markets_covered": 5,
-      "history_league_prior": null,
-      "home": "尼斯",
-      "independent_team_form_available": false,
-      "kickoff_utc": "2026-12-18T17:00:00+00:00",
-      "lead_minutes_at_recording": 175.23,
-      "league": "法国杯",
-      "legacy_market_input_hash": "9f99935ec4a2999d9124",
-      "market_handicap_integer": "-1",
-      "market_minus_history_prior_spf": null,
-      "market_odds_implied": {
-        "exact_score": {
-          "method": "inverse_decimal_odds_normalized; not independent forecasting",
-          "overround": 0.459813,
-          "probabilities": {
-            "0:0": 0.0428137,
-            "0:1": 0.05708494,
-            "0:2": 0.0428137,
-            "0:3": 0.02075816,
-            "0:4": 0.00685019,
-            "0:5": 0.0019572,
-            "1:0": 0.06523993,
-            "1:1": 0.12454895,
-            "1:2": 0.0805905,
-            "1:3": 0.03425096,
-            "1:4": 0.0124549,
-            "1:5": 0.0039144,
-            "2:0": 0.05480154,
-            "2:1": 0.10960308,
-            "2:2": 0.07611325,
-            "2:3": 0.02978345,
-            "2:4": 0.01141699,
-            "2:5": 0.0034251,
-            "3:0": 0.03113724,
-            "3:1": 0.04566795,
-            "3:2": 0.03425096,
-            "3:3": 0.01851403,
-            "4:0": 0.01141699,
-            "4:1": 0.01802682,
-            "4:2": 0.01522265,
-            "5:0": 0.00548015,
-            "5:1": 0.00761132,
-            "5:2": 0.00570849,
-            "平其它": 0.0034251,
-            "胜其它": 0.01370038,
-            "负其它": 0.01141699
-          },
-          "top_three": [
-            {
-              "outcome": "1:1",
-              "probability": 0.12454895
-            },
-            {
-              "outcome": "2:1",
-              "probability": 0.10960308
-            },
-            {
-              "outcome": "1:2",
-              "probability": 0.0805905
-            }
-          ]
-        },
-        "half_full": {
-          "method": "inverse_decimal_odds_normalized; not independent forecasting",
-          "overround": 0.254785,
-          "probabilities": {
-            "aa": 0.16264266,
-            "ad": 0.06375592,
-            "ah": 0.03622496,
-            "da": 0.11068736,
-            "dd": 0.1593898,
-            "dh": 0.14896243,
-            "ha": 0.03320621,
-            "hd": 0.06375592,
-            "hh": 0.22137473
-          },
-          "top_three": [
-            {
-              "outcome": "hh",
-              "probability": 0.22137473
-            },
-            {
-              "outcome": "aa",
-              "probability": 0.16264266
-            },
-            {
-              "outcome": "dd",
-              "probability": 0.1593898
-            }
-          ]
-        },
-        "rqspf": {
-          "method": "inverse_decimal_odds_normalized; not independent forecasting",
-          "overround": 0.139445,
-          "probabilities": {
-            "away": 0.58120564,
-            "draw": 0.23403214,
-            "home": 0.18476222
-          },
-          "top_three": [
-            {
-              "outcome": "away",
-              "probability": 0.58120564
-            },
-            {
-              "outcome": "draw",
-              "probability": 0.23403214
-            },
-            {
-              "outcome": "home",
-              "probability": 0.18476222
-            }
-          ]
-        },
-        "spf": {
-          "method": "inverse_decimal_odds_normalized; not independent forecasting",
-          "overround": 0.138996,
-          "probabilities": {
-            "away": 0.29761577,
-            "draw": 0.29964728,
-            "home": 0.40273694
-          },
-          "top_three": [
-            {
-              "outcome": "home",
-              "probability": 0.40273694
-            },
-            {
-              "outcome": "draw",
-              "probability": 0.29964728
-            },
-            {
-              "outcome": "away",
-              "probability": 0.29761577
-            }
-          ]
-        },
-        "total_goals": {
-          "method": "inverse_decimal_odds_normalized; not independent forecasting",
-          "overround": 0.253711,
-          "probabilities": {
-            "0": 0.049852,
-            "1": 0.11729882,
-            "2": 0.24170666,
-            "3": 0.24542522,
-            "4": 0.14909009,
-            "5": 0.09329029,
-            "6": 0.0613563,
-            "7": 0.04198063
-          },
-          "top_three": [
-            {
-              "outcome": "3",
-              "probability": 0.24542522
-            },
-            {
-              "outcome": "2",
-              "probability": 0.24170666
-            },
-            {
-              "outcome": "4",
-              "probability": 0.14909009
-            }
-          ]
-        }
-      },
-      "model_class": "market_and_prior_research_not_independent_model",
-      "model_id": "market_5way_with_historical_league_context_v041",
-      "official_005_prediction": null,
-      "prior_available_for_match": false,
-      "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
-      "source_match_key": "5002",
-      "t_match_id": "t:2026-12-19:周五002",
-      "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
-      "true_xg_available": false,
-      "warnings": [
-        "All five market probabilities are derived from current T odds; they are NOT independent forecasts.",
-        "Historical priors are completed EARLIER calendar years only and cannot predict a specific matchup.",
-        "No independently verified 005, lineup, injuries, or xG data in these inputs.",
-        "Historical result frequencies are not historical bookmaker quoted prices.",
-        "Historical Chinese Jingcai half/full and integer handicap prices are not reconstructed."
-      ]
-    },
-    {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "de1470ea5b0902a05868f009",
-      "away": "奥斯纳",
-      "betting_instruction": false,
-      "five_markets_covered": 5,
-      "history_league_prior": {
-        "asof_rule": "season_year < fixture_calendar_year; current year strictly excluded",
-        "ft_1x2": {
-          "away": 0.33333333,
-          "draw": 0.20915033,
-          "home": 0.45751634
-        },
-        "league_keys": [
-          "GER2"
-        ],
-        "quality": "league_prior_only; NOT team form, xG, or independently timestamped historical odds",
-        "sample_size": 153,
-        "selected_complete_prior_years": [
-          2025
-        ],
-        "source": "history_feed/league_seasons.json",
-        "source_kind": "previous_seasons_aggregated_real_results",
-        "top_exact_scores": [
-          {
-            "count": 20,
-            "historical_frequency": 0.13071895,
-            "score": "2:1"
-          },
-          {
-            "count": 17,
-            "historical_frequency": 0.11111111,
-            "score": "1:0"
-          },
-          {
-            "count": 14,
-            "historical_frequency": 0.09150327,
-            "score": "1:2"
-          },
-          {
-            "count": 11,
-            "historical_frequency": 0.07189542,
-            "score": "2:0"
-          },
-          {
-            "count": 10,
-            "historical_frequency": 0.06535948,
-            "score": "1:1"
-          },
-          {
-            "count": 10,
-            "historical_frequency": 0.06535948,
-            "score": "0:2"
-          },
-          {
-            "count": 10,
-            "historical_frequency": 0.06535948,
-            "score": "2:2"
-          },
-          {
-            "count": 9,
-            "historical_frequency": 0.05882353,
-            "score": "0:0"
-          }
-        ],
-        "total_goals": {
-          "0": 0.05882353,
-          "1": 0.16339869,
-          "2": 0.20261438,
-          "3": 0.2875817,
-          "4": 0.12418301,
-          "5": 0.11111111,
-          "6": 0.03921569,
-          "7": 0.0130719
-        }
-      },
-      "home": "纽伦堡",
-      "independent_team_form_available": false,
-      "kickoff_utc": "2026-12-18T17:30:00+00:00",
-      "lead_minutes_at_recording": 205.23,
-      "league": "德乙",
-      "legacy_market_input_hash": "cd74ff62ae432686164b",
-      "market_handicap_integer": "-1",
-      "market_minus_history_prior_spf": {
-        "away": -0.111237,
-        "draw": 0.030544,
-        "home": 0.080693
-      },
-      "market_odds_implied": {
-        "exact_score": {
-          "method": "inverse_decimal_odds_normalized; not independent forecasting",
-          "overround": 0.459468,
-          "probabilities": {
-            "0:0": 0.03806561,
-            "0:1": 0.04567874,
-            "0:2": 0.02740724,
-            "0:3": 0.01245784,
-            "0:4": 0.00342591,
-            "0:5": 0.00124578,
-            "1:0": 0.08060953,
-            "1:1": 0.097883,
-            "1:2": 0.05958096,
-            "1:3": 0.02210261,
-            "1:4": 0.00761312,
-            "1:5": 0.00274072,
-            "2:0": 0.08060953,
-            "2:1": 0.10541247,
-            "2:2": 0.05958096,
-            "2:3": 0.02362693,
-            "2:4": 0.00856476,
-            "2:5": 0.00228394,
-            "3:0": 0.05270623,
-            "3:1": 0.0685181,
-            "3:2": 0.04282381,
-            "3:3": 0.01756874,
-            "4:0": 0.02283937,
-            "4:1": 0.03262767,
-            "4:2": 0.02210261,
-            "5:0": 0.00806095,
-            "5:1": 0.01141968,
-            "5:2": 0.00856476,
-            "平其它": 0.00342591,
-            "胜其它": 0.02283937,
-            "负其它": 0.00761312
-          },
-          "top_three": [
-            {
-              "outcome": "2:1",
-              "probability": 0.10541247
-            },
-            {
-              "outcome": "1:1",
-              "probability": 0.097883
-            },
-            {
-              "outcome": "1:0",
-              "probability": 0.08060953
-            }
-          ]
-        },
-        "half_full": {
-          "method": "inverse_decimal_odds_normalized; not independent forecasting",
-          "overround": 0.254566,
-          "probabilities": {
-            "aa": 0.11226595,
-            "ad": 0.05693488,
-            "ah": 0.04428268,
-            "da": 0.08051397,
-            "dd": 0.12454504,
-            "dh": 0.18536936,
-            "ha": 0.02656961,
-            "hd": 0.05693488,
-            "hh": 0.31258363
-          },
-          "top_three": [
-            {
-              "outcome": "hh",
-              "probability": 0.31258363
-            },
-            {
-              "outcome": "dh",
-              "probability": 0.18536936
-            },
-            {
-              "outcome": "dd",
-              "probability": 0.12454504
-            }
-          ]
-        },
-        "rqspf": {
-          "method": "inverse_decimal_odds_normalized; not independent forecasting",
-          "overround": 0.139854,
-          "probabilities": {
-            "away": 0.45693002,
-            "draw": 0.2811877,
-            "home": 0.26188228
-          },
-          "top_three": [
-            {
-              "outcome": "away",
-              "probability": 0.45693002
-            },
-            {
-              "outcome": "draw",
-              "probability": 0.2811877
-            },
-            {
-              "outcome": "home",
-              "probability": 0.26188228
-            }
-          ]
-        },
-        "spf": {
-          "method": "inverse_decimal_odds_normalized; not independent forecasting",
-          "overround": 0.139886,
-          "probabilities": {
-            "away": 0.22209647,
-            "draw": 0.23969428,
-            "home": 0.53820925
-          },
-          "top_three": [
-            {
-              "outcome": "home",
-              "probability": 0.53820925
-            },
-            {
-              "outcome": "draw",
-              "probability": 0.23969428
-            },
-            {
-              "outcome": "away",
-              "probability": 0.22209647
-            }
-          ]
-        },
-        "total_goals": {
-          "method": "inverse_decimal_odds_normalized; not independent forecasting",
-          "overround": 0.253391,
-          "probabilities": {
-            "0": 0.04432419,
-            "1": 0.11732873,
-            "2": 0.18132622,
-            "3": 0.24548781,
-            "4": 0.19945885,
-            "5": 0.10637805,
-            "6": 0.06137195,
-            "7": 0.04432419
-          },
-          "top_three": [
-            {
-              "outcome": "3",
-              "probability": 0.24548781
-            },
-            {
-              "outcome": "4",
-              "probability": 0.19945885
-            },
-            {
-              "outcome": "2",
-              "probability": 0.18132622
-            }
-          ]
-        }
-      },
-      "model_class": "market_and_prior_research_not_independent_model",
-      "model_id": "market_5way_with_historical_league_context_v041",
-      "official_005_prediction": null,
-      "prior_available_for_match": true,
-      "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
-      "source_match_key": "5003",
-      "t_match_id": "t:2026-12-19:周五003",
-      "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
-      "true_xg_available": false,
-      "warnings": [
-        "All five market probabilities are derived from current T odds; they are NOT independent forecasts.",
-        "Historical priors are completed EARLIER calendar years only and cannot predict a specific matchup.",
-        "No independently verified 005, lineup, injuries, or xG data in these inputs.",
-        "Historical result frequencies are not historical bookmaker quoted prices.",
-        "Historical Chinese Jingcai half/full and integer handicap prices are not reconstructed."
-      ]
-    },
-    {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "a1885d4229188b575e8075c6",
-      "away": "拉齐奥",
-      "betting_instruction": false,
-      "five_markets_covered": 5,
-      "history_league_prior": {
-        "asof_rule": "season_year < fixture_calendar_year; current year strictly excluded",
-        "ft_1x2": {
-          "away": 0.3253012,
-          "draw": 0.28313253,
-          "home": 0.39156627
-        },
-        "league_keys": [
-          "ITA1"
-        ],
-        "quality": "league_prior_only; NOT team form, xG, or independently timestamped historical odds",
-        "sample_size": 166,
-        "selected_complete_prior_years": [
-          2025
-        ],
-        "source": "history_feed/league_seasons.json",
-        "source_kind": "previous_seasons_aggregated_real_results",
-        "top_exact_scores": [
-          {
-            "count": 19,
-            "historical_frequency": 0.11445783,
-            "score": "0:1"
-          },
-          {
-            "count": 18,
-            "historical_frequency": 0.10843373,
-            "score": "0:0"
-          },
-          {
-            "count": 17,
-            "historical_frequency": 0.10240964,
-            "score": "1:0"
-          },
-          {
-            "count": 17,
-            "historical_frequency": 0.10240964,
-            "score": "1:1"
-          },
-          {
-            "count": 14,
-            "historical_frequency": 0.08433735,
-            "score": "1:2"
-          },
-          {
-            "count": 14,
-            "historical_frequency": 0.08433735,
-            "score": "2:1"
-          },
-          {
-            "count": 13,
-            "historical_frequency": 0.07831325,
-            "score": "2:0"
-          },
-          {
-            "count": 10,
-            "historical_frequency": 0.06024096,
-            "score": "2:2"
-          }
-        ],
-        "total_goals": {
-          "0": 0.10843373,
-          "1": 0.21686747,
-          "2": 0.23493976,
-          "3": 0.21686747,
-          "4": 0.15060241,
-          "5": 0.04216867,
-          "6": 0.02409639,
-          "7": 0.0060241
-        }
-      },
-      "home": "弗洛西诺",
-      "independent_team_form_available": false,
-      "kickoff_utc": "2026-12-18T17:30:00+00:00",
-      "lead_minutes_at_recording": 205.23,
-      "league": "意甲",
-      "legacy_market_input_hash": "d27b0b12379b9a3d8091",
-      "market_handicap_integer": "+1",
-      "market_minus_history_prior_spf": {
-        "away": 0.164845,
-        "draw": -0.040767,
-        "home": -0.124078
-      },
-      "market_odds_implied": {
-        "exact_score": {
-          "method": "inverse_decimal_odds_normalized; not independent forecasting",
-          "overround": 0.459829,
-          "probabilities": {
-            "0:0": 0.02283373,
-            "0:1": 0.04892942,
-            "0:2": 0.04892942,
-            "0:3": 0.03261962,
-            "0:4": 0.01522249,
-            "0:5": 0.00761124,
-            "1:0": 0.03261962,
-            "1:1": 0.07828708,
-            "1:2": 0.09448441,
-            "1:3": 0.06227381,
-            "1:4": 0.02978313,
-            "1:5": 0.01370024,
-            "2:0": 0.02854216,
-            "2:1": 0.06523923,
-            "2:2": 0.07784227,
-            "2:3": 0.05956626,
-            "2:4": 0.02740048,
-            "2:5": 0.01141687,
-            "3:0": 0.01522249,
-            "3:1": 0.0342506,
-            "3:2": 0.03605326,
-            "3:3": 0.0342506,
-            "4:0": 0.00761124,
-            "4:1": 0.01370024,
-            "4:2": 0.01370024,
-            "5:0": 0.00342506,
-            "5:1": 0.00685012,
-            "5:2": 0.00685012,
-            "平其它": 0.01370024,
-            "胜其它": 0.02283373,
-            "负其它": 0.0342506
-          },
-          "top_three": [
-            {
-              "outcome": "1:2",
-              "probability": 0.09448441
-            },
-            {
-              "outcome": "1:1",
-              "probability": 0.07828708
-            },
-            {
-              "outcome": "2:2",
-              "probability": 0.07784227
-            }
-          ]
-        },
-        "half_full": {
-          "method": "inverse_decimal_odds_normalized; not independent forecasting",
-          "overround": 0.254891,
-          "probabilities": {
-            "aa": 0.27012955,
-            "ad": 0.06375057,
-            "ah": 0.03984411,
-            "da": 0.1695494,
-            "dd": 0.10282351,
-            "dh": 0.08854246,
-            "ha": 0.04687542,
-            "hd": 0.06375057,
-            "hh": 0.1547344
-          },
-          "top_three": [
-            {
-              "outcome": "aa",
-              "probability": 0.27012955
-            },
-            {
-              "outcome": "da",
-              "probability": 0.1695494
-            },
-            {
-              "outcome": "hh",
-              "probability": 0.1547344
-            }
-          ]
-        },
-        "rqspf": {
-          "method": "inverse_decimal_odds_normalized; not independent forecasting",
-          "overround": 0.139847,
-          "probabilities": {
-            "away": 0.24369748,
-            "draw": 0.25210084,
-            "home": 0.50420168
-          },
-          "top_three": [
-            {
-              "outcome": "home",
-              "probability": 0.50420168
-            },
-            {
-              "outcome": "draw",
-              "probability": 0.25210084
-            },
-            {
-              "outcome": "away",
-              "probability": 0.24369748
-            }
-          ]
-        },
-        "spf": {
-          "method": "inverse_decimal_odds_normalized; not independent forecasting",
-          "overround": 0.13978,
-          "probabilities": {
-            "away": 0.49014638,
-            "draw": 0.2423652,
-            "home": 0.26748842
-          },
-          "top_three": [
-            {
-              "outcome": "away",
-              "probability": 0.49014638
-            },
-            {
-              "outcome": "home",
-              "probability": 0.26748842
-            },
-            {
-              "outcome": "draw",
-              "probability": 0.2423652
-            }
-          ]
-        },
-        "total_goals": {
-          "method": "inverse_decimal_odds_normalized; not independent forecasting",
-          "overround": 0.254796,
-          "probabilities": {
-            "0": 0.02656474,
-            "1": 0.07969421,
-            "2": 0.14622791,
-            "3": 0.2183403,
-            "4": 0.20699795,
-            "5": 0.1410517,
-            "6": 0.0905616,
-            "7": 0.0905616
-          },
-          "top_three": [
-            {
-              "outcome": "3",
-              "probability": 0.2183403
-            },
-            {
-              "outcome": "4",
-              "probability": 0.20699795
-            },
-            {
-              "outcome": "2",
-              "probability": 0.14622791
-            }
-          ]
-        }
-      },
-      "model_class": "market_and_prior_research_not_independent_model",
-      "model_id": "market_5way_with_historical_league_context_v041",
-      "official_005_prediction": null,
-      "prior_available_for_match": true,
-      "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
-      "source_match_key": "5004",
-      "t_match_id": "t:2026-12-19:周五004",
-      "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
-      "true_xg_available": false,
-      "warnings": [
-        "All five market probabilities are derived from current T odds; they are NOT independent forecasts.",
-        "Historical priors are completed EARLIER calendar years only and cannot predict a specific matchup.",
-        "No independently verified 005, lineup, injuries, or xG data in these inputs.",
-        "Historical result frequencies are not historical bookmaker quoted prices.",
-        "Historical Chinese Jingcai half/full and integer handicap prices are not reconstructed."
-      ]
-    },
-    {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "496f9bd5d2f38f20264e7827",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "ea40b58c02385dcd468a003e",
       "away": "赫拉克勒",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -734,7 +21,7 @@
       "home": "格拉夫",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-18T19:00:00+00:00",
-      "lead_minutes_at_recording": 295.23,
+      "lead_minutes_at_recording": 12.06,
       "league": "荷乙",
       "legacy_market_input_hash": "a9892916b6c9e5d91469",
       "market_handicap_integer": "+1",
@@ -900,7 +187,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": false,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "5005",
       "t_match_id": "t:2026-12-19:周五005",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -914,8 +201,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "af220dadba57f560beb90bd6",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "6adda73ed8aadcd377d12e6a",
       "away": "不来梅",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -992,14 +279,14 @@
       "home": "拜仁",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-18T19:30:00+00:00",
-      "lead_minutes_at_recording": 325.23,
+      "lead_minutes_at_recording": 42.06,
       "league": "德甲",
-      "legacy_market_input_hash": "be10056c7ee5290c68df",
+      "legacy_market_input_hash": "17530b2d9ee842edc116",
       "market_handicap_integer": "-1",
       "market_minus_history_prior_spf": {
-        "away": -0.216205,
-        "draw": -0.065354,
-        "home": 0.281559
+        "away": -0.213905,
+        "draw": -0.061158,
+        "home": 0.275063
       },
       "market_odds_implied": {
         "exact_score": {
@@ -1084,47 +371,47 @@
         },
         "rqspf": {
           "method": "inverse_decimal_odds_normalized; not independent forecasting",
-          "overround": 0.138563,
+          "overround": 0.138649,
           "probabilities": {
-            "away": 0.25985214,
-            "draw": 0.21421957,
-            "home": 0.52592829
+            "away": 0.26613151,
+            "draw": 0.21420341,
+            "home": 0.51966508
           },
           "top_three": [
             {
               "outcome": "home",
-              "probability": 0.52592829
+              "probability": 0.51966508
             },
             {
               "outcome": "away",
-              "probability": 0.25985214
+              "probability": 0.26613151
             },
             {
               "outcome": "draw",
-              "probability": 0.21421957
+              "probability": 0.21420341
             }
           ]
         },
         "spf": {
           "method": "inverse_decimal_odds_normalized; not independent forecasting",
-          "overround": 0.138351,
+          "overround": 0.139213,
           "probabilities": {
-            "away": 0.11712849,
-            "draw": 0.15686851,
-            "home": 0.72600301
+            "away": 0.11942845,
+            "draw": 0.16106406,
+            "home": 0.71950749
           },
           "top_three": [
             {
               "outcome": "home",
-              "probability": 0.72600301
+              "probability": 0.71950749
             },
             {
               "outcome": "draw",
-              "probability": 0.15686851
+              "probability": 0.16106406
             },
             {
               "outcome": "away",
-              "probability": 0.11712849
+              "probability": 0.11942845
             }
           ]
         },
@@ -1162,7 +449,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "5006",
       "t_match_id": "t:2026-12-19:周五006",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -1176,8 +463,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "5605067a901f1138765ea6c5",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "c917a7273326dc135c500dfa",
       "away": "谢菲联",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -1185,7 +472,7 @@
       "home": "西布罗姆",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-18T20:00:00+00:00",
-      "lead_minutes_at_recording": 355.23,
+      "lead_minutes_at_recording": 72.06,
       "league": "英冠",
       "legacy_market_input_hash": "96834fd0f20e683bcaee",
       "market_handicap_integer": "-1",
@@ -1351,7 +638,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": false,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "5007",
       "t_match_id": "t:2026-12-19:周五007",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -1365,8 +652,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "bf6db2e1f8699e387a514b78",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "afbb8abb5c20ca8268746141",
       "away": "新英格兰",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -1445,7 +732,7 @@
       "home": "温哥华",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T02:00:00+00:00",
-      "lead_minutes_at_recording": 715.23,
+      "lead_minutes_at_recording": 432.06,
       "league": "美职",
       "legacy_market_input_hash": "d6c8464a55ffb3e53839",
       "market_handicap_integer": "-1",
@@ -1615,7 +902,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "5008",
       "t_match_id": "t:2026-12-19:周五008",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -1629,8 +916,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "f111dabb2c1d489b7dd2282d",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "394b0ed7331d85c6ac119faf",
       "away": "东京FC",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -1710,7 +997,7 @@
       "home": "水户蜀葵",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T05:00:00+00:00",
-      "lead_minutes_at_recording": 895.23,
+      "lead_minutes_at_recording": 612.06,
       "league": "日职",
       "legacy_market_input_hash": "b101f2e78a1716fbaa1a",
       "market_handicap_integer": "+1",
@@ -1880,7 +1167,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6001",
       "t_match_id": "t:2026-12-19:周六001",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -1894,8 +1181,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "7ddb1b0e9153abbd90aef60a",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "1b229d4c5651cc456877b28f",
       "away": "浦和红钻",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -1975,7 +1262,7 @@
       "home": "长崎航海",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T05:30:00+00:00",
-      "lead_minutes_at_recording": 925.23,
+      "lead_minutes_at_recording": 642.06,
       "league": "日职",
       "legacy_market_input_hash": "af31469bc6b4ef101dc7",
       "market_handicap_integer": "+1",
@@ -2145,7 +1432,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6002",
       "t_match_id": "t:2026-12-19:周六002",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -2159,8 +1446,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "16ed6ae65ce92f4eb23d44ea",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "7043e17589f6ade8770e3644",
       "away": "横滨水手",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -2240,7 +1527,7 @@
       "home": "神户胜利",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T06:00:00+00:00",
-      "lead_minutes_at_recording": 955.23,
+      "lead_minutes_at_recording": 672.06,
       "league": "日职",
       "legacy_market_input_hash": "32a1a04377f1c70db213",
       "market_handicap_integer": "-1",
@@ -2410,7 +1697,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6003",
       "t_match_id": "t:2026-12-19:周六003",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -2424,8 +1711,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "f380004a27b3231110d21a48",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "d835c950349a5f4b5dddd919",
       "away": "柏太阳神",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -2505,7 +1792,7 @@
       "home": "川崎前锋",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T07:00:00+00:00",
-      "lead_minutes_at_recording": 1015.23,
+      "lead_minutes_at_recording": 732.06,
       "league": "日职",
       "legacy_market_input_hash": "6586803071e0d58d0ba9",
       "market_handicap_integer": "+1",
@@ -2675,7 +1962,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6004",
       "t_match_id": "t:2026-12-19:周六004",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -2689,8 +1976,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "e87cd8c586b68c29ef49ead4",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "6db0ca809b4b51523138548a",
       "away": "墨胜利",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -2698,7 +1985,7 @@
       "home": "墨尔本城",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T08:40:00+00:00",
-      "lead_minutes_at_recording": 1115.23,
+      "lead_minutes_at_recording": 832.06,
       "league": "澳超",
       "legacy_market_input_hash": "21b16fdedb5f89f00b98",
       "market_handicap_integer": "+1",
@@ -2864,7 +2151,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": false,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6005",
       "t_match_id": "t:2026-12-19:周六005",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -2878,8 +2165,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "7b3007d1d2a283365c4e7731",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "9f13db95f420fed0674b268a",
       "away": "纽卡斯尔",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -2958,7 +2245,7 @@
       "home": "布伦特",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T12:30:00+00:00",
-      "lead_minutes_at_recording": 1345.23,
+      "lead_minutes_at_recording": 1062.06,
       "league": "英超",
       "legacy_market_input_hash": "0d2ea9ced053ca016dcb",
       "market_handicap_integer": "-1",
@@ -3128,7 +2415,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6006",
       "t_match_id": "t:2026-12-19:周六006",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -3142,8 +2429,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "e85b8041bf177a2622dbf819",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "c5e1c1ef28f8db90860809cb",
       "away": "桑坦德",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -3220,7 +2507,7 @@
       "home": "塞维利亚",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T13:00:00+00:00",
-      "lead_minutes_at_recording": 1375.23,
+      "lead_minutes_at_recording": 1092.06,
       "league": "西甲",
       "legacy_market_input_hash": "000a3f1d6305edb1d2d6",
       "market_handicap_integer": "-1",
@@ -3390,7 +2677,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6008",
       "t_match_id": "t:2026-12-19:周六008",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -3404,8 +2691,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "0e4d216d9581aa50839d42bb",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "5e107124d3244c6ddaa7e39c",
       "away": "科隆",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -3482,7 +2769,7 @@
       "home": "美因茨",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T14:30:00+00:00",
-      "lead_minutes_at_recording": 1465.23,
+      "lead_minutes_at_recording": 1182.06,
       "league": "德甲",
       "legacy_market_input_hash": "d2e7c44d8d66340d7161",
       "market_handicap_integer": "-1",
@@ -3652,7 +2939,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6009",
       "t_match_id": "t:2026-12-19:周六009",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -3666,8 +2953,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "01edbf465585901e5d3d7a1e",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "3ab9674061aec90f9c74bf56",
       "away": "汉堡",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -3744,7 +3031,7 @@
       "home": "埃沃斯堡",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T14:30:00+00:00",
-      "lead_minutes_at_recording": 1465.23,
+      "lead_minutes_at_recording": 1182.06,
       "league": "德甲",
       "legacy_market_input_hash": "fe78a8a21ac5c57a9d93",
       "market_handicap_integer": "-1",
@@ -3914,7 +3201,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6010",
       "t_match_id": "t:2026-12-19:周六010",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -3928,8 +3215,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "560a2b1acb69ac30e52ba8db",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "da9fa1d07801950660240027",
       "away": "考文垂",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -4008,7 +3295,7 @@
       "home": "伯恩茅斯",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T15:00:00+00:00",
-      "lead_minutes_at_recording": 1495.23,
+      "lead_minutes_at_recording": 1212.06,
       "league": "英超",
       "legacy_market_input_hash": "d31741bca51a75db4c8d",
       "market_handicap_integer": "-1",
@@ -4178,7 +3465,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6011",
       "t_match_id": "t:2026-12-19:周六011",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -4192,8 +3479,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "f07b2dde312e5e6d2174c120",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "06371adbbb6ccab06fe8c904",
       "away": "富勒姆",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -4272,7 +3559,7 @@
       "home": "利兹联",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T15:00:00+00:00",
-      "lead_minutes_at_recording": 1495.23,
+      "lead_minutes_at_recording": 1212.06,
       "league": "英超",
       "legacy_market_input_hash": "01dae8be7c8eae29a71e",
       "market_handicap_integer": "-1",
@@ -4442,7 +3729,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6012",
       "t_match_id": "t:2026-12-19:周六012",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -4456,8 +3743,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "ebd7c0e5935cb9eb796e5958",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "018c8c0409f3599cbe3ef0ef",
       "away": "赫尔城",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -4536,7 +3823,7 @@
       "home": "曼城",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T15:00:00+00:00",
-      "lead_minutes_at_recording": 1495.23,
+      "lead_minutes_at_recording": 1212.06,
       "league": "英超",
       "legacy_market_input_hash": "10f2617e1452f565eb12",
       "market_handicap_integer": "-2",
@@ -4706,7 +3993,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6013",
       "t_match_id": "t:2026-12-19:周六013",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -4720,8 +4007,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "5dad3f6a8dcdd42526ad778f",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "cf428ce993978c289a3c87d4",
       "away": "阿尔克马",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -4800,7 +4087,7 @@
       "home": "SBV精英",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T15:30:00+00:00",
-      "lead_minutes_at_recording": 1525.23,
+      "lead_minutes_at_recording": 1242.06,
       "league": "荷甲",
       "legacy_market_input_hash": "2ee5fc6bde9cb6c90b75",
       "market_handicap_integer": "+1",
@@ -4970,7 +4257,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6014",
       "t_match_id": "t:2026-12-19:周六014",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -4984,8 +4271,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "6a3c486a927750f84c99838e",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "4c98a5c01e87e182468279c7",
       "away": "科莫",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -5062,7 +4349,7 @@
       "home": "AC米兰",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T17:00:00+00:00",
-      "lead_minutes_at_recording": 1615.23,
+      "lead_minutes_at_recording": 1332.06,
       "league": "意甲",
       "legacy_market_input_hash": "dfc167b3215ac8a89059",
       "market_handicap_integer": "+1",
@@ -5232,7 +4519,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6015",
       "t_match_id": "t:2026-12-20:周六015",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -5246,8 +4533,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "7c0f6c3eb5ec6c0923662176",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "c1a730077a2b3dc75b01f160",
       "away": "热刺",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -5326,7 +4613,7 @@
       "home": "利物浦",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T17:30:00+00:00",
-      "lead_minutes_at_recording": 1645.23,
+      "lead_minutes_at_recording": 1362.06,
       "league": "英超",
       "legacy_market_input_hash": "10fd197b30d281259517",
       "market_handicap_integer": "-1",
@@ -5496,7 +4783,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6016",
       "t_match_id": "t:2026-12-20:周六016",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -5510,8 +4797,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "a0afbb48ecd1e2d7526437d1",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "6bdffb81ef319c2c8c75922b",
       "away": "多特蒙德",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -5588,7 +4875,7 @@
       "home": "莱红牛",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T17:30:00+00:00",
-      "lead_minutes_at_recording": 1645.23,
+      "lead_minutes_at_recording": 1362.06,
       "league": "德甲",
       "legacy_market_input_hash": "12f3d36def6066b9d5bd",
       "market_handicap_integer": "-1",
@@ -5758,7 +5045,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6017",
       "t_match_id": "t:2026-12-20:周六017",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -5772,8 +5059,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "d1d1869029ea142b02eb48b9",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "ca54fe827c6bb93776320590",
       "away": "比利亚雷",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -5850,7 +5137,7 @@
       "home": "奥萨苏纳",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T17:30:00+00:00",
-      "lead_minutes_at_recording": 1645.23,
+      "lead_minutes_at_recording": 1362.06,
       "league": "西甲",
       "legacy_market_input_hash": "dede15192000dfad5f59",
       "market_handicap_integer": "+1",
@@ -6020,7 +5307,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6018",
       "t_match_id": "t:2026-12-20:周六018",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -6034,8 +5321,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "82fde495489a8625730a3966",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "a125568c78b3fcf9feb07bbc",
       "away": "尤文图斯",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -6112,7 +5399,7 @@
       "home": "罗马",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-19T19:45:00+00:00",
-      "lead_minutes_at_recording": 1780.23,
+      "lead_minutes_at_recording": 1497.06,
       "league": "意甲",
       "legacy_market_input_hash": "1546c4ff5a34dfb47ae2",
       "market_handicap_integer": "-1",
@@ -6282,7 +5569,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "6019",
       "t_match_id": "t:2026-12-20:周六019",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -6296,8 +5583,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "03a430d0bee9148c7fae5300",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "07459b63697983f8cebe853e",
       "away": "纽喷气机",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -6305,7 +5592,7 @@
       "home": "阿德莱德",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-20T08:00:00+00:00",
-      "lead_minutes_at_recording": 2515.23,
+      "lead_minutes_at_recording": 2232.06,
       "league": "澳超",
       "legacy_market_input_hash": "a9f780d54aaf4d8499b9",
       "market_handicap_integer": "-1",
@@ -6471,7 +5758,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": false,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "7001",
       "t_match_id": "t:2026-12-20:周日001",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -6485,8 +5772,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "2c55471bc1e325c05682bbdc",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "f1c5c0bcc742c244d2713d05",
       "away": "海牙",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -6565,7 +5852,7 @@
       "home": "奈梅亨",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-20T11:15:00+00:00",
-      "lead_minutes_at_recording": 2710.23,
+      "lead_minutes_at_recording": 2427.06,
       "league": "荷甲",
       "legacy_market_input_hash": "750feb62cc9ec428c013",
       "market_handicap_integer": "-1",
@@ -6735,7 +6022,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "7002",
       "t_match_id": "t:2026-12-20:周日002",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -6749,8 +6036,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "fceca6a5a5914abfe285a460",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "63f8d7d233cf090a2757316c",
       "away": "博洛尼亚",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -6827,7 +6114,7 @@
       "home": "佛罗伦萨",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-20T11:30:00+00:00",
-      "lead_minutes_at_recording": 2725.23,
+      "lead_minutes_at_recording": 2442.06,
       "league": "意甲",
       "legacy_market_input_hash": "1baf3f9fd30cb121d004",
       "market_handicap_integer": "-1",
@@ -6997,7 +6284,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "7003",
       "t_match_id": "t:2026-12-20:周日003",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -7011,8 +6298,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "36d226158bf8e3dd59b058ec",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "f7233e120962308bd7c86bea",
       "away": "马拉加",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -7089,7 +6376,7 @@
       "home": "巴列卡诺",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-20T13:00:00+00:00",
-      "lead_minutes_at_recording": 2815.23,
+      "lead_minutes_at_recording": 2532.06,
       "league": "西甲",
       "legacy_market_input_hash": "3515eab0122f1121d85c",
       "market_handicap_integer": "-1",
@@ -7259,7 +6546,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "7004",
       "t_match_id": "t:2026-12-20:周日004",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -7273,8 +6560,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "743a67cb6228d09c509dac28",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "43df1692ada07d3aa81b4a12",
       "away": "南锡",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -7282,7 +6569,7 @@
       "home": "里昂",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-20T13:45:00+00:00",
-      "lead_minutes_at_recording": 2860.23,
+      "lead_minutes_at_recording": 2577.06,
       "league": "法国杯",
       "legacy_market_input_hash": "f483058562993e615026",
       "market_handicap_integer": "-1",
@@ -7448,7 +6735,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": false,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "7005",
       "t_match_id": "t:2026-12-20:周日005",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -7462,8 +6749,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "16d2b81046f971ce023588c2",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "8a06f4c02c24aac2b29ace30",
       "away": "水晶宫",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -7542,7 +6829,7 @@
       "home": "桑德兰",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-20T14:00:00+00:00",
-      "lead_minutes_at_recording": 2875.23,
+      "lead_minutes_at_recording": 2592.06,
       "league": "英超",
       "legacy_market_input_hash": "7ea74c8cc5d4e67abe78",
       "market_handicap_integer": "-1",
@@ -7712,7 +6999,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "7006",
       "t_match_id": "t:2026-12-20:周日006",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -7726,8 +7013,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "0c2a431b4c175fd59cd1eaad",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "87eb8a088a71ecf50950009f",
       "away": "蒙扎",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -7804,7 +7091,7 @@
       "home": "威尼斯",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-20T14:00:00+00:00",
-      "lead_minutes_at_recording": 2875.23,
+      "lead_minutes_at_recording": 2592.06,
       "league": "意甲",
       "legacy_market_input_hash": "fd6b2b282bc57917bb4b",
       "market_handicap_integer": "-1",
@@ -7974,7 +7261,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "7008",
       "t_match_id": "t:2026-12-20:周日008",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -7988,8 +7275,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "5fba1f1ec569f12b16486954",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "2831f13aa18036f94b0bf2da",
       "away": "卡利亚里",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -8066,7 +7353,7 @@
       "home": "都灵",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-20T14:00:00+00:00",
-      "lead_minutes_at_recording": 2875.23,
+      "lead_minutes_at_recording": 2592.06,
       "league": "意甲",
       "legacy_market_input_hash": "7359dedcc6eb5cc68998",
       "market_handicap_integer": "-1",
@@ -8236,7 +7523,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "7009",
       "t_match_id": "t:2026-12-20:周日009",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -8250,8 +7537,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "90842b85490b874384033482",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "697a47a990b6b08ab9023ca2",
       "away": "马竞",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -8328,7 +7615,7 @@
       "home": "塞尔塔",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-20T15:15:00+00:00",
-      "lead_minutes_at_recording": 2950.23,
+      "lead_minutes_at_recording": 2667.06,
       "league": "西甲",
       "legacy_market_input_hash": "2fdddeea88e27bb228e9",
       "market_handicap_integer": "+1",
@@ -8498,7 +7785,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "7011",
       "t_match_id": "t:2026-12-20:周日011",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -8512,8 +7799,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "f0426c182abffed5bb571f81",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "37eb9c74308ddf75daad05f5",
       "away": "曼联",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -8592,7 +7879,7 @@
       "home": "阿森纳",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-20T16:30:00+00:00",
-      "lead_minutes_at_recording": 3025.23,
+      "lead_minutes_at_recording": 2742.06,
       "league": "英超",
       "legacy_market_input_hash": "fbc7f4c805526a3421ee",
       "market_handicap_integer": "-1",
@@ -8762,7 +8049,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "7012",
       "t_match_id": "t:2026-12-21:周日012",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -8776,8 +8063,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "4febc4d4b14ab9c2b08663b3",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "60ecdd931a793477ff803e91",
       "away": "霍芬海姆",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -8854,7 +8141,7 @@
       "home": "柏林联合",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-20T16:30:00+00:00",
-      "lead_minutes_at_recording": 3025.23,
+      "lead_minutes_at_recording": 2742.06,
       "league": "德甲",
       "legacy_market_input_hash": "555b582de7ae0bb6fea7",
       "market_handicap_integer": "+1",
@@ -9024,7 +8311,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "7013",
       "t_match_id": "t:2026-12-21:周日013",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -9038,8 +8325,8 @@
       ]
     },
     {
-      "analysis_created_at_utc": "2026-12-18T14:04:46.176247+00:00",
-      "analysis_input_hash": "6db44e273f2738699a1bc2d0",
+      "analysis_created_at_utc": "2026-12-18T18:47:56.315056+00:00",
+      "analysis_input_hash": "6c6c73999d295dbbb90ea5f8",
       "away": "门兴",
       "betting_instruction": false,
       "five_markets_covered": 5,
@@ -9116,7 +8403,7 @@
       "home": "沙尔克04",
       "independent_team_form_available": false,
       "kickoff_utc": "2026-12-20T18:30:00+00:00",
-      "lead_minutes_at_recording": 3145.23,
+      "lead_minutes_at_recording": 2862.06,
       "league": "德甲",
       "legacy_market_input_hash": "fca3be605a94cfb33e76",
       "market_handicap_integer": "-1",
@@ -9286,7 +8573,7 @@
       "official_005_prediction": null,
       "prior_available_for_match": true,
       "schema_version": "TPlusFiveMarketHistory.0.4.1",
-      "source_input_cutoff_utc": "2026-12-18T14:04:46+00:00",
+      "source_input_cutoff_utc": "2026-12-18T18:47:56+00:00",
       "source_match_key": "7014",
       "t_match_id": "t:2026-12-21:周日014",
       "time_confidence": "upstream_local_time_assumed_Asia_Shanghai_not_verified",
@@ -9302,5 +8589,5 @@
   ],
   "research_only": true,
   "schema_version": "TPlusFiveMarketHistory.0.4.1",
-  "source_feed_generated_at_utc": "2026-12-18T14:04:46+00:00"
+  "source_feed_generated_at_utc": "2026-12-18T18:47:56+00:00"
 }
