@@ -3,58 +3,6 @@
   "cases": [
     {
       "fixture": {
-        "away": "威尼斯",
-        "home": "卡利亚里",
-        "kickoff_utc": "2026-12-12T14:00:00+00:00",
-        "league": "意甲",
-        "t_match_id": "t:2026-12-12:周六007"
-      },
-      "formal_independent_model_evaluated": false,
-      "has_prematch_baseline_record": true,
-      "provider_state": {
-        "espn": "CANDIDATE_FOUND",
-        "football_data": "CANDIDATE_FOUND"
-      },
-      "sources": {
-        "espn": [
-          {
-            "away": "Venezia",
-            "away_id": "17530",
-            "finished": true,
-            "full_time": [
-              0,
-              0
-            ],
-            "home": "Cagliari",
-            "home_id": "2925",
-            "kickoff_utc": "2026-12-12T14:00Z",
-            "match_id": "401874820",
-            "provider": "espn",
-            "status": "STATUS_FULL_TIME"
-          }
-        ],
-        "football_data": [
-          {
-            "away": "Venezia FC",
-            "away_id": 454,
-            "finished": true,
-            "full_time": [
-              0,
-              0
-            ],
-            "home": "Cagliari Calcio",
-            "home_id": 104,
-            "kickoff_utc": "2026-12-12T14:00:00Z",
-            "match_id": 558494,
-            "provider": "football_data",
-            "status": "FINISHED"
-          }
-        ]
-      },
-      "verification_state": "NOT_MANUALLY_APPROVED"
-    },
-    {
-      "fixture": {
         "away": "博洛尼亚",
         "home": "科莫",
         "kickoff_utc": "2026-12-12T19:45:00+00:00",
@@ -183,7 +131,7 @@
             "kickoff_utc": "2026-12-19T17:00Z",
             "match_id": "401875044",
             "provider": "espn",
-            "status": "STATUS_SCHEDULED"
+            "status": "STATUS_FIRST_HALF"
           }
         ],
         "football_data": [
@@ -197,7 +145,7 @@
             "kickoff_utc": "2026-12-19T17:00:00Z",
             "match_id": 558479,
             "provider": "football_data",
-            "status": "TIMED"
+            "status": "IN_PLAY"
           }
         ]
       },
@@ -342,9 +290,9 @@
       "verification_state": "NOT_MANUALLY_APPROVED"
     }
   ],
-  "checked_at_utc": "2026-12-19T13:15:57.595669+00:00",
+  "checked_at_utc": "2026-12-19T17:40:11.877256+00:00",
   "fixture_identity_conflicts": [],
-  "fixtures_examined": 7,
+  "fixtures_examined": 6,
   "note_cn": "发现的比赛只作为候选；未经人工批准的双源比赛身份绝不自动升级；杯赛加时与点球必须另行确认90分钟比分。",
   "provider_requests": 12,
   "schema_version": "TPlusNonLaLigaV5.2"
