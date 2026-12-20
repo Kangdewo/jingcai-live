@@ -124,28 +124,34 @@
           {
             "away": "Monza",
             "away_id": "4007",
-            "finished": false,
-            "full_time": null,
+            "finished": true,
+            "full_time": [
+              1,
+              2
+            ],
             "home": "Venezia",
             "home_id": "17530",
             "kickoff_utc": "2026-12-20T14:00Z",
             "match_id": "401875118",
             "provider": "espn",
-            "status": "STATUS_SCHEDULED"
+            "status": "STATUS_FULL_TIME"
           }
         ],
         "football_data": [
           {
             "away": "AC Monza",
             "away_id": 5911,
-            "finished": false,
-            "full_time": null,
+            "finished": true,
+            "full_time": [
+              1,
+              2
+            ],
             "home": "Venezia FC",
             "home_id": 454,
             "kickoff_utc": "2026-12-20T14:00:00Z",
             "match_id": 558488,
             "provider": "football_data",
-            "status": "TIMED"
+            "status": "FINISHED"
           }
         ]
       },
@@ -170,35 +176,41 @@
           {
             "away": "Cagliari",
             "away_id": "2925",
-            "finished": false,
-            "full_time": null,
+            "finished": true,
+            "full_time": [
+              1,
+              0
+            ],
             "home": "Torino",
             "home_id": "239",
             "kickoff_utc": "2026-12-20T14:00Z",
             "match_id": "401874785",
             "provider": "espn",
-            "status": "STATUS_SCHEDULED"
+            "status": "STATUS_FULL_TIME"
           }
         ],
         "football_data": [
           {
             "away": "Cagliari Calcio",
             "away_id": 104,
-            "finished": false,
-            "full_time": null,
+            "finished": true,
+            "full_time": [
+              1,
+              0
+            ],
             "home": "Torino FC",
             "home_id": 586,
             "kickoff_utc": "2026-12-20T14:00:00Z",
             "match_id": 558487,
             "provider": "football_data",
-            "status": "TIMED"
+            "status": "FINISHED"
           }
         ]
       },
       "verification_state": "NOT_MANUALLY_APPROVED"
     }
   ],
-  "checked_at_utc": "2026-12-20T13:24:34.108426+00:00",
+  "checked_at_utc": "2026-12-20T22:27:33.476292+00:00",
   "fixture_identity_conflicts": [],
   "fixtures_examined": 4,
   "note_cn": "发现的比赛只作为候选；未经人工批准的双源比赛身份绝不自动升级；杯赛加时与点球必须另行确认90分钟比分。",
