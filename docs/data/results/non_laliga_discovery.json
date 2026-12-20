@@ -89,14 +89,17 @@
           {
             "away": "Como 1907",
             "away_id": 7397,
-            "finished": false,
-            "full_time": null,
+            "finished": true,
+            "full_time": [
+              1,
+              1
+            ],
             "home": "AC Milan",
             "home_id": 98,
             "kickoff_utc": "2026-12-19T17:00:00Z",
             "match_id": 558479,
             "provider": "football_data",
-            "status": "TIMED"
+            "status": "FINISHED"
           }
         ]
       },
@@ -138,14 +141,17 @@
           {
             "away": "Juventus FC",
             "away_id": 109,
-            "finished": false,
-            "full_time": null,
+            "finished": true,
+            "full_time": [
+              0,
+              3
+            ],
             "home": "AS Roma",
             "home_id": 100,
             "kickoff_utc": "2026-12-19T19:45:00Z",
             "match_id": 558481,
             "provider": "football_data",
-            "status": "TIMED"
+            "status": "FINISHED"
           }
         ]
       },
@@ -244,7 +250,7 @@
       "verification_state": "NOT_MANUALLY_APPROVED"
     }
   ],
-  "checked_at_utc": "2026-12-19T22:13:04.298342+00:00",
+  "checked_at_utc": "2026-12-20T06:25:47.289540+00:00",
   "fixture_identity_conflicts": [],
   "fixtures_examined": 5,
   "note_cn": "发现的比赛只作为候选；未经人工批准的双源比赛身份绝不自动升级；杯赛加时与点球必须另行确认90分钟比分。",
