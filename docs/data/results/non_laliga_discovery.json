@@ -3,110 +3,6 @@
   "cases": [
     {
       "fixture": {
-        "away": "科莫",
-        "home": "AC米兰",
-        "kickoff_utc": "2026-12-19T17:00:00+00:00",
-        "league": "意甲",
-        "t_match_id": "t:2026-12-20:周六015"
-      },
-      "formal_independent_model_evaluated": false,
-      "has_prematch_baseline_record": true,
-      "provider_state": {
-        "espn": "CANDIDATE_FOUND",
-        "football_data": "CANDIDATE_FOUND"
-      },
-      "sources": {
-        "espn": [
-          {
-            "away": "Como",
-            "away_id": "2572",
-            "finished": true,
-            "full_time": [
-              1,
-              1
-            ],
-            "home": "AC Milan",
-            "home_id": "103",
-            "kickoff_utc": "2026-12-19T17:00Z",
-            "match_id": "401875044",
-            "provider": "espn",
-            "status": "STATUS_FULL_TIME"
-          }
-        ],
-        "football_data": [
-          {
-            "away": "Como 1907",
-            "away_id": 7397,
-            "finished": true,
-            "full_time": [
-              1,
-              1
-            ],
-            "home": "AC Milan",
-            "home_id": 98,
-            "kickoff_utc": "2026-12-19T17:00:00Z",
-            "match_id": 558479,
-            "provider": "football_data",
-            "status": "FINISHED"
-          }
-        ]
-      },
-      "verification_state": "NOT_MANUALLY_APPROVED"
-    },
-    {
-      "fixture": {
-        "away": "尤文图斯",
-        "home": "罗马",
-        "kickoff_utc": "2026-12-19T19:45:00+00:00",
-        "league": "意甲",
-        "t_match_id": "t:2026-12-20:周六019"
-      },
-      "formal_independent_model_evaluated": false,
-      "has_prematch_baseline_record": true,
-      "provider_state": {
-        "espn": "CANDIDATE_FOUND",
-        "football_data": "CANDIDATE_FOUND"
-      },
-      "sources": {
-        "espn": [
-          {
-            "away": "Juventus",
-            "away_id": "111",
-            "finished": true,
-            "full_time": [
-              0,
-              3
-            ],
-            "home": "AS Roma",
-            "home_id": "104",
-            "kickoff_utc": "2026-12-19T19:45Z",
-            "match_id": "401874813",
-            "provider": "espn",
-            "status": "STATUS_FULL_TIME"
-          }
-        ],
-        "football_data": [
-          {
-            "away": "Juventus FC",
-            "away_id": 109,
-            "finished": true,
-            "full_time": [
-              0,
-              3
-            ],
-            "home": "AS Roma",
-            "home_id": 100,
-            "kickoff_utc": "2026-12-19T19:45:00Z",
-            "match_id": 558481,
-            "provider": "football_data",
-            "status": "FINISHED"
-          }
-        ]
-      },
-      "verification_state": "NOT_MANUALLY_APPROVED"
-    },
-    {
-      "fixture": {
         "away": "蒙扎",
         "home": "威尼斯",
         "kickoff_utc": "2026-12-20T14:00:00+00:00",
@@ -210,10 +106,10 @@
       "verification_state": "NOT_MANUALLY_APPROVED"
     }
   ],
-  "checked_at_utc": "2026-12-26T14:15:31.284505+00:00",
+  "checked_at_utc": "2026-12-26T22:50:50.550223+00:00",
   "fixture_identity_conflicts": [],
-  "fixtures_examined": 4,
+  "fixtures_examined": 2,
   "note_cn": "发现的比赛只作为候选；未经人工批准的双源比赛身份绝不自动升级；杯赛加时与点球必须另行确认90分钟比分。",
-  "provider_requests": 5,
+  "provider_requests": 4,
   "schema_version": "TPlusNonLaLigaV5.2"
 }
